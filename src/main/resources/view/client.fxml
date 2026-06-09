@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.shape.Line?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="568.0" prefWidth="746.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1">
+   <children>
+      <Button layoutX="558.0" layoutY="242.0" mnemonicParsing="false" text="View live bid" />
+      <Line endX="542.0" layoutX="219.0" layoutY="423.0" startX="-204.0" />
+      <VBox layoutX="34.0" layoutY="91.0" prefHeight="144.0" prefWidth="196.0">
+         <children>
+            <Button mnemonicParsing="false" text="Starting Price" />
+            <Button mnemonicParsing="false" text="Item Name" />
+         </children>
+      </VBox>
+      <TextField layoutX="628.0" layoutY="385.0" prefHeight="25.0" prefWidth="83.0" text="Place Bid" />
+      <TextArea layoutX="210.0" layoutY="236.0" prefHeight="13.0" prefWidth="196.0" text="Bid History&#10;&#10;" />
+      <Button layoutX="276.0" layoutY="102.0" mnemonicParsing="false" text="Current Highest Bid" />
+      <AnchorPane layoutX="3.0" layoutY="8.0" prefHeight="83.0" prefWidth="740.0">
+
+         <children>
+            <Label layoutX="317.0" layoutY="14.0" text="User Name" />
+            <Button layoutX="511.0" layoutY="10.0" mnemonicParsing="false" text="Disconnected" />
+         </children>
+      </AnchorPane>
+   </children>
+</AnchorPane>
